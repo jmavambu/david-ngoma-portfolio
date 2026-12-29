@@ -122,7 +122,7 @@ export const projects: Project[] = [
     index: "01",
     title: "Composite Wing-Box",
     type: "Aerospace Structures · Academic Project",
-    image: "/images/wing-box.jpg",
+    image: "/images/wing-box.webp",
     alt: "Concept render of a large composite aircraft wing-box structure on tooling inside a manufacturing lab",
     description:
       "Collaborated on the design and construction of a wing-box using advanced composite materials. As a key member of the lower skin team, I helped carry the build from design intent to a precision assembly.",
@@ -137,7 +137,7 @@ export const projects: Project[] = [
     index: "02",
     title: "Sustainable Welding Table",
     type: "Manufacturing Capstone · Parker Hannifin",
-    image: "/images/welding-table.jpg",
+    image: "/images/welding-table.webp",
     alt: "Concept render of a heavy-duty steel welding table with clamps and saddle-leg supports in a fabrication shop",
     description:
       "Designed and researched a sustainable welding table for saddle legs used in vessels. The capstone brought durability, functionality, and real-world fabrication needs into one practical design brief.",

@@ -200,7 +200,7 @@ export default function Hero({ ready }: HeroProps) {
             >
               <motion.img
                 className="hero__image"
-                src="/images/hero-hardware.jpg"
+                src="/images/hero-hardware.webp"
                 alt="Concept rendering of a precision aerospace hardware assembly with machined aluminium, a turbine rotor, and carbon fibre"
                 initial={{ scale: 1.16 }}
                 animate={ready ? { scale: 1.03 } : { scale: 1.16 }}
