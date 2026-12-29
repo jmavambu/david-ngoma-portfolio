@@ -201,7 +201,7 @@ export default function Hero({ ready }: HeroProps) {
               <motion.img
                 className="hero__image"
                 src="/images/hero-hardware.webp"
-                alt="Concept rendering of a precision aerospace hardware assembly with machined aluminium, a turbine rotor, and carbon fibre"
+                alt="Concept rendering of a rugged avionics integrated display unit with side keys, rotary knobs, and a glass-cockpit flight and navigation display"
                 initial={{ scale: 1.16 }}
                 animate={ready ? { scale: 1.03 } : { scale: 1.16 }}
                 transition={{ duration: 1.6, delay: 0.42, ease: [0.22, 1, 0.36, 1] }}
@@ -273,7 +273,7 @@ export default function Hero({ ready }: HeroProps) {
             animate={ready ? { opacity: 1 } : { opacity: 0 }}
             transition={{ duration: 0.6, delay: 1.1 }}
           >
-            <span>Fig. 01</span> Precision hardware · illustrative render
+            <span>Fig. 01</span> Integrated display unit · illustrative render
           </motion.p>
         </motion.div>
       </div>
